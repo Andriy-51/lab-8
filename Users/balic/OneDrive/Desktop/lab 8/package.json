@@ -1,0 +1,20 @@
+{
+  "name": "auth-proxy-lab",
+  "version": "1.0.0",
+  "description": "Authentication proxy that injects credentials into HTTP requests",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.4.0",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "jsonwebtoken": "^9.0.0",
+    "morgan": "^1.10.0",
+    "body-parser": "^1.20.2"
+  }
+}
